@@ -2,6 +2,10 @@
 
 # Laravel Rust Webhooks
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-webhooks?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-webhooks/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-webhooks/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-webhooks/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-webhooks?style=flat-square)](LICENSE.md)
+
 Outgoing webhooks for a [Laravel for Rust](https://laravel.com/rust/docs) app: endpoints stored in a `webhooks` table, each listening to created/updated/deleted events of one model or of every model, HMAC-signed JSON calls on the queue with retries, and a delivery log.
 
 A Rust take on [jeffersongoncalves/laravel-webhooks](https://github.com/jeffersongoncalves/laravel-webhooks), the base of [filament-webhooks](https://github.com/jeffersongoncalves/filament-webhooks). Its own signed delivery replaces spatie/laravel-webhook-server, with the same `Signature` header. Same design as [laravel-go-webhooks](https://github.com/jeffersongoncalves/laravel-go-webhooks).
