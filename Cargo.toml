@@ -1,0 +1,24 @@
+[package]
+name = "jeffersongoncalves-laravel-rust-webhooks"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Outgoing webhooks for Laravel for Rust: stored endpoints per model and event, HMAC-signed JSON calls on the queue with retries, and a delivery log"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-webhooks"
+keywords = ["laravel", "webhooks", "webhook", "hmac"]
+
+[lib]
+name = "laravel_rust_webhooks"
+
+[dependencies]
+hex = "0.4"
+hmac = "0.12"
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
