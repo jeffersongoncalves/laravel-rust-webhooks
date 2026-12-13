@@ -9,7 +9,7 @@
 use std::fmt;
 use std::time::Duration;
 
-use hmac::{Hmac, Mac};
+use hmac::{Hmac, KeyInit, Mac};
 use laravel::config::{Config, Env};
 use laravel::container::Registrar;
 use laravel::db::Json;
